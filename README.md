@@ -1,5 +1,7 @@
 # cell-vlm
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 C inference engine for `HuggingFaceTB/SmolVLM-256M-Instruct` (`SigLIP-base-patch16-512` vision encoder, `4x4` pixel-shuffle connector, and `SmolLM2-135M` text decoder) targeting the Sony PlayStation 3 Cell Broadband Engine (1 PowerPC PPE, 6 user-accessible SPEs, `215 MiB` visible XDR DRAM, Linux `ppc64`, `libspe2`).
 
 Reads `.jpg`, `.png`, `.bmp`, or `.ppm` images via `stb_image.h`, runs the `512x512` vision encoder and text decoder across the 6 SPEs (`spu/cell_vlm_spu.c`, `34.3 KiB` SPU `.text`), and outputs text captions. Total stripped size is `295 KB` (`259 KB` PPE binary + `36 KB` SPE ELF).
@@ -69,4 +71,4 @@ make SPU_CC=/path/to/spu-gcc SPU_SIZE=/path/to/spu-size \
 
 ## License
 
-MIT — Venia LLC. Includes public-domain `stb_image.h` (`nothings/stb`).
+[MITNC-1.0](LICENSE) (MIT + No Claude, see [the-shop/mitnc](https://github.com/the-shop/mitnc)) — Venia LLC. Includes public-domain `stb_image.h` (`nothings/stb`).
